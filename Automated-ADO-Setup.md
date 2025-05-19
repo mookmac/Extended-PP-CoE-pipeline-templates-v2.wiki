@@ -17,7 +17,7 @@ Go to [https://portal.azure.com](https://portal.azure.com "https://portal.azure.
 - Copy & paste the contents of the following file into a new YAML Pipeline (ensuring to select "Save" at the end rather than "Save & Run"):
 
 ---
-## **[automated-ADO-setup.yml](https://dev.azure.com/ceox/Ceox%20Code%20Library/_git/Ceox%20Code%20Library?path=/Deployment/Scripts/Automated-ADO-Setup.yml)**
+## **[automated-ADO-setup.yml](https://github.com/mookmac/Extended-PP-CoE-pipeline-templates-v2/blob/main/pipelines/automated-ADO-setup.yml)**
 
 ---
 
