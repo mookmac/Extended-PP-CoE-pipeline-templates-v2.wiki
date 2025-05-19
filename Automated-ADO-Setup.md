@@ -29,7 +29,7 @@ _Organization Settings -> Pipelines -> Settings -> Protect access to repositorie
 - Repeat the above, but this time at the project level; Amend Pipelines settings in **Project** Settings, uncheck the "_Protect access to repositories in YAML pipelines_" option:
 _Project Settings -> Pipelines -> Settings -> Protect access to repositories in YAML pipelines_
 
-- Assign the project build service account as a Project Administrator for the new project (see [Optional Steps](/Wiki/Automated-Deployments/Enterprise-Pipelines/Optional-Additional-ADO-Setup-Steps) for an alternative approach):
+- Assign the project build service account as a Project Administrator for the new project (see [Optional Steps](https://github.com/mookmac/Extended-PP-CoE-pipeline-templates-v2/wiki/Optional-Additional-ADO-Setup-Steps) for an alternative approach):
 _Project Settings -> General -> Overview -> Add Administrator -> [Project Name] Build Service -> Add_
 
 - Grant repo permissions for the build service account:
